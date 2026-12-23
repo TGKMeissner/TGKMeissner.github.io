@@ -44,6 +44,8 @@ Schleich, J., Gassmann, X., Faure, C. and Meissner, T (2016): ["Making the Impli
 ::: {.research-column}
 ## Working Papers
 
+["Correction to: Recursive Preferences, Correlation Aversion, and the Temporal Resolution of Uncertainty"](https://arxiv.org/pdf/2612.16969), with [Maximilian L. Schmitt](https://www.maastrichtuniversity.nl/ml-schmitt){.black-link} and [Lorenzo Stanca](https://lorenzomstanca.com/){.black-link}
+
 ["Different Consumption Responses to Equivalent Changes in the Real Interest Rate"](asymmetric-consumption-responses.pdf), with [Ciril Bosch-Rosa](https://www.boschrosa.com/){.black-link}, [Frank Heinemann](https://www.tu.berlin/en/macroeconomics/team/prof-dr-frank-heinemann){.black-link} and [Baptiste Massenot](https://sites.google.com/site/bmassenot/){.black-link}
 
 ["Tricked into trouble: Deception, threat, and coercion in exploitative labor relations"](https://cris.maastrichtuniversity.nl/ws/portalfiles/portal/312285991/RM25007_v2.pdf), with Max Schmitt, Gewei Cao and Hannes Rusch
